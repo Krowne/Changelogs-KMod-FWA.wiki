@@ -33,3 +33,21 @@
 ![](https://github.com/Krowne/Changelogs/blob/master/new.png) Added option, to make normal calls instead of WhatsApp calls, from the call button on the conversation screen.<br>
 ![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corrections for the latest beta versions of Google Play.<br>
 ![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Other corrections of errors.<br>
+
+***
+
+### 10-12-2016 - v2.5.1
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Now, when you save a theme, the privacy settings will not be saved to the theme.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) You can now hide your status online, in the WhatsApp widget or in the main screen of the module (it is configured in the privacy section).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Security warning bubbles are now the same as custom bubbles (dates and warnings).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Now the corners that are shown in the bubbles, when a link or a quote is displayed, are no longer displayed.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Added GIF finder (2.16.353+) and server selector (2.16.356+).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Added option to activate video call.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Added option to hide the contact photo and groups.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Moved text from Responder, from "Text left side" to "Text Central" section in the conversations section.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Now when you press the apply changes button, a dialog box is displayed while applying the changes.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Added Arabic language.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Fixed the problem that forced closing when you entered KMod from WhatsApp.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corrections for the latest beta versions of Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Other corrections of errors.<br>
