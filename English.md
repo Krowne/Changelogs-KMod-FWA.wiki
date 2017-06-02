@@ -1,6 +1,17 @@
 # KMod FWA
 <br>
 
+### 07-05-2017 - v2.5.6
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added options to hide writing and recording audio in the privacy section.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to hide when connected from within WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added French language.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Delete the privacy option to see the last connection of the others and hide the own, until  problem solved.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Delete KMod shortcut button from WhatsApp Settings, now accessed with the menu button on the main interface.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other issues.<br>
+
+***
+
 ### 07-05-2017 - v2.5.5
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added 3 highlight for contacts.<br>
