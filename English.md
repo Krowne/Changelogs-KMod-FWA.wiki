@@ -2,20 +2,20 @@
 <br>
 ### 25-08-2017 - v2.5.7
 
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added load screen for KMod FWA, this screen will display the time it takes to load the application (no extra time).
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added again the option to hide last connection, but be able to see the connection of your contacts.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added icons in the status section.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now the Tabs called and states can be hidden independently.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added new privacy option, to hide contacts or groups in the list of chats (These will not be seen even when they send you messages.)
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) New option of highlighting contacts and groups. Now you can choose up to 8 positions of colors, and in each position, as many contacts or groups as you want.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to perform searches of contacts or groups, in the two previous options.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restricted access to Android 7+ until Xposed will be fully functional for Nougat (currently does not work with resources).
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed support for versions lower than 2.17.287.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Deleted section of error log. Now you have to check the errors in the Xposed registry.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed option to hide Tabs.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed privacy options.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Optimization of the code.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added load screen for KMod FWA, this screen will display the time it takes to load the application (no extra time).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added again the option to hide last connection, but be able to see the connection of your contacts.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added icons in the status section.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now the Tabs called and states can be hidden independently.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added new privacy option, to hide contacts or groups in the list of chats (These will not be seen even when they send you messages.)<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) New option of highlighting contacts and groups. Now you can choose up to 8 positions of colors, and in each position, as many contacts or groups as you want.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to perform searches of contacts or groups, in the two previous options.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restricted access to Android 7+ until Xposed will be fully functional for Nougat (currently does not work with resources).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed support for versions lower than 2.17.287.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Deleted section of error log. Now you have to check the errors in the Xposed registry.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed option to hide Tabs.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed privacy options.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Optimization of the code.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.<br>
 
 ***
 
