@@ -1,6 +1,15 @@
 # KMod FWA
 <br>
 
+### 04-09-2017 - v2.5.8
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to send photos at the highest quality.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed privacy option to hide last connection.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed all lists, now displayed correctly.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.<br>
+
+***
+
 ### 25-08-2017 - v2.5.7
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added load screen for KMod FWA, this screen will display the time it takes to load the application (no extra time).<br>
