@@ -256,4 +256,4 @@
 
 ![](https://github.com/Krowne/Changelogs/blob/master/new.png) Initial release.<br>
 
-## Crediti: mrkarim
+## Crediti di traduzione: mrkarim
