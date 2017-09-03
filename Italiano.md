@@ -3,10 +3,10 @@
 
 ### 04-09-2017 - v2.5.8
 
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per inviare foto alla massima qualità.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemata opzione privacy per nascondere l'ultimo accesso.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemate tutte le liste, ora correttamente visualizzate.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per inviare foto alla massima qualità.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemata opzione privacy per nascondere l'ultimo accesso.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemate tutte le liste, ora correttamente visualizzate.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.<br>
 
 ***
 
