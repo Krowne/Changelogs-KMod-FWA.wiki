@@ -1,0 +1,261 @@
+# KMod FWA
+<br>
+
+### 04-09-2017 - v2.5.8
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para enviar fotos a máxima calidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada opción de privacidad para ocultar última conexión.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arregladas todas las listas, ahora se muestran correctamente.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros errores.<br>
+
+***
+
+### 25-08-2017 - v2.5.7
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida pantalla de carga de KMod, esta pantalla se mostrará el tiempo que tarde en cargar la aplicacion (no tiene tiempo extra).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida de nuevo la opción de ocultar última conexión, y poder ver la de la nuestros contactos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidos iconos en la sección estados.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora los Tabs llamadas y estados, se pueden ocultar independientemente.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida nueva opción de privacidad, para ocultar contactos o grupos en la lista de chats (estos no se verán ni cuando nos manden mensajes).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Nueva opción de resalte de contactos y grupos, hora puedes elegir hasta 8 posiciones de colores, y en cada posición, tantos contactos o grupos como se quiera.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para poder realizar busquedas de contactos o grupos, en las dos opciones anteriores.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Acceso restringido a Android 7+ hasta que Xposed sea totalmente funcional para Nougat (actualmente no funciona con recursos).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminado el soporte para versiones inferiores a la 2.17.287.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminada sección del registro de errores. Ahora se consultan los errores en el registro de Xposed.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada opción de ocultar TABS.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arregladas opciones de privacidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Optimización del código.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros errores.<br>
+
+***
+
+### 02-06-2017 - v2.5.6
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidas opciones, para ocultar Escribiendo y Grabando audio, en la sección de privacidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para ocultar cuando se está conectado desde dentro de WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadido idioma Francés.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Borrada la opción de privacidad para ver la última conexión de los demás y ocultar la propia, hasta solucionar el problema.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Borrado botón de acceso directo a KMod desde Ajustes de WhatsApp, ahora se accede con el botón de menu de la interfaz principal.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros problemas.<br>
+
+***
+
+### 07-05-2017 - v2.5.5
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se han añadido 3 resaltes para los contactos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados resaltes para contactos y grupos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregido el ojo del widget.<br>
+
+***
+
+### 06-05-2017 - v2.5.4
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para ocultar el tab de estado, estados y llamadas o todos los tabs.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidos iconos para nueva opción de Fijar chat.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Actualización a las últimas versiones de Google Play.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Corregidas la opción para llamadas normales, ahora añade el símbolo + para poder realizar las llamadas correctamente.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se ha corredigo el botón de acceso a KMod FWA desde el menú principal. Ahora el botón se mantiene aunque te desplaces por las pestañas.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados varios errores.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Otras correcciones de errores.<br>
+
+***
+
+### 24-02-2017 - v2.5.3
+
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Debido a los cambios realizados en las últimas versiones de WhatsApp, KMod no funciona en las versión 2.17.x y superior. Esta actualización le permite mantenerse en WhatsApp 2.16.396 hasta 2.16.399 sin mostrar ningún mensaje de actualización.<br>
+
+***
+
+### 10-12-2016 - v2.5.2
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidos avatares en la pantalla de conversación de la pantalla de contactos y grupos (En grupos se ostrará el icono de grupo, no el icono de contacto).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción para hacer llamadas normales en lugar de llamadas de WhatsApp, desde el botón de llamada en la pantalla de conversación.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Correcciones para las últimas versiones beta de Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Otras correcciones de errores.<br>
+
+***
+
+### 10-12-2016 - v2.5.1
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Ahora, cuando guarde un tema, la configuración de privacidad no se guardará en éste.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Ahora puedes ocultar tu estado de en línea, desde el widget de WhatsApp o desde la pantalla principal del módulo (se configura desde la sección de privacidad).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Las burbujas de advertencia de seguridad son ahora las mismas que las burbujas personalizadas (fechas y advertencias).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Ahora las esquinas que se muestran en las burbujas, cuando se muestra un enlace o se cita un comentario, ya no se muestran.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido buscador de gif (2.16.353+) y selector de servidor (2.16.356+).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción para activar videollamada.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción para ocultar la foto de contacto y grupos.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Cambiado texto de Responder, de la sección de "Texto lado izquierdo" a "Texto central" en la sección de conversaciones.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Ahora al pulsar el botón aplicar cambios, se muestra una ventana de dialogo mientras aplican los cambios.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido idioma Árabe.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Solucionado el problema que forzaba cierre cuando entrabas a KMod desde WhatsApp.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Correcciones para las últimas versiones beta de Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Otras correcciones de errores.<br>
+
+***
+
+### 14-11-2016 - v2.5.0
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Nueva interfaz de ventanas flotantes para KMod.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidos bocadillos BB SRB.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción para activar nueva interfaz Status de WhatsApp (Solo para 2.16.353 o superior).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción para seleccionar el idioma de KMod desde dentro de la sección Ajustes.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido idioma Holandés.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción para cambiar el color de la interfaz de KMod (Clara, Oscura, Azul).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción de ocultar los mensajes leidos (Podrás ver cuando leen los mensajes enviados por ti, pero no podrán ver cuando tu lees los mensajes que recibes).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción para desactivar informe de entrega (Cuando recibas un mensaje, esté no aparecerá como recibido).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Arreglado el problema, de cuando se ocultaba la última conexión, se quedaba siempre en línea.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Correcciones para las últimas versiones beta de Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Otras correcciones de errores.<br>
+
+***
+
+### 24-10-2016 - v2.4.5
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida una nueva burbuja.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido resalte en grupos.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido resalte en contactos (hasta 3).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido soporte para GIF en Galería.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido opción para ocultar última conexión (tu verás la de los demás, pero los demás no la tuya).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido idioma Italiano.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Arreglada sección copia de seguridad, ahora puedes guardar y cargar temas correctamente con sus imagenes de fondo.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Correcciones para la última versión beta de Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Solucionados otros errores.<br>
+
+***
+
+### 06-09-2016 - v2.4.1
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidos bocadillos bWin.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Actualización del SDK de Android a la versión 24.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Arreglado botón de donación.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Correcciones para la última versión beta de Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Solucionados otros errores.<br>
+
+***
+
+### 19-08-2016  - v2.3.9.1
+
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Se ha corregido un error, que no permitía abrir KMod en dispositivos Samsung.<br>
+
+***
+
+### 18-08-2016  - v2.3.9
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidos bocadillos iOS.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/del.png) Eliminado el acceso a KMod desde el menú.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Correcciones para la última versión beta de Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Solucionados otros errores.<br>
+
+***
+
+### 27-06-2016  - v2.3.8
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidos iconos de la nueva interfaz. Interfaz > Iconos > Cabecera > Conversaciones > Iconos > Cabecera.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida personalización de botones flotantes.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida personalización del botón flotante, del contador de mensajes, en pantalla de conversación.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Correcciones para la última versión beta de Google Play.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Solucionados otros errores.<br>
+
+***
+
+### 08-06-2016  - v2.3.6
+
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corregido un fallo de la versión 2.3.5, para acceder a la sección de copia de seguridad.<br>
+
+***
+
+### 07-06-2016  - v2.3.5
+
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corregidos errores para la última versión beta de Play Store.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Se han solucionado algunos problemas.<br>
+
+***
+
+### 26-05-2016  - v2.3.4
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Ahora se puede guardar la aplicación en la memoria interna o la tarjeta SD.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corregidos errores para la última versión beta de Play Store.<br>
+
+***
+
+### 24-05-2016  - v2.3.3
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido autoupdate, para detectar y descargar las futuras versiones de KMod.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Se han solucionado algunos problemas.<br>
+
+***
+
+### 12-05-2016  - v2.3.1
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido soporte para versiones Beta de Play Store, en la sección: Personalización > Interfaz > Iconos > General<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Arreglado el botón de ocultar cámara, en la pantalla de conversación.<br>
+
+***
+
+### 11-05-2016  - v2.3.0
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Actualización para funcionar desde la versión 2.16.13, o versiones superiores y betas.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Actualizados algunos iconos de interfaz.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Restructuradas algunas secciones de interfaz.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/del.png) Eliminada la sección de configuración de ajustes, ahora esta configuración se aplica desde la sección de interfaz (se recomienda revisar dicha sección en temas ya creados).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Añadida opción para ocultar el icono del Launcher.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Más cambios generales.<br>
+
+***
+
+### 23-03-2016  - v2.2.1
+
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corrección de errores del idioma Ruso.<br>
+
+***
+
+### 09-03-2016  - v2.2.0
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Ahora el degradado se aplicará en todas las cabeceras.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Ahora cuando cargas o guardas desde la sección de copia de seguridad, se guardará una copia de la imagen de fondo de la pantalla de conversación en la carpeta Imágenes KMod, en la carpeta KMod en su tarjeta SD o la memoria interna. (No funciona correctamente en dispositivos de Samsung).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Reorganización del menú de personalización. Ahora las secciones están mejor organizadas y son más intuitivas.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Opción para seleccionar un color de fondo en la pantalla de conversación, cuando hay una imagen añadida.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido idioma ruso.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidas dos nuevas categorías de iconos en todas las secciones.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido icono de Documentos en la sección de Adjuntar de la pantalla de conversación.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida configuración del icono KMod, de la sección Ajustes.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/del.png) Color base borrado de las cabeceras.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corregido error que no mostraba correctamente el color de nombres de la lista de contactos.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Corregida la opción de guardar configuración de todos los dispositivos de Samsung.<br>
+
+***
+
+### 25-12-2015  - v2.1.0
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida sección Formato del Texto (cambiar el tamaño de texto) en secciones Llamadas, Chats y Contactos.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido nuevos dos nuevos ticks y bocadillos.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción de colorear los textos de las miniaturas, al mandar links.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidas dos nuevas categorías de iconos para las secciones:<br>
+----> Personalización > Conversaciones > Iconos > Pie<br>
+----> Personalización > Conversaciones > Iconos > Categorías<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida opción de ocultar iconos en pantalla de conversación (llamadas, cámara, micrófono):<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadida configuración del desplegable del menú<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido tintado automático de la barra de estado, al mismo color que la cabecera (esta opción se aplicará a todo el sistema).<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadidos idiomas: Portugués (Brasil), Bengalí, Hindi, Turco.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Reestructurada la sección de Contacto en Ayuda.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Acceso directo al Repertorio de Xposed desde la sección Ayuda.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Añadido acceso directo al foro de XDA-Developers, para cargar y descargar temas, desde la sección Copia de seguridad.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Arreglados iconos de la sección: Personalización > Conversaciones > Iconos > Categorias<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Arreglada opción de acceso directo a KMod desde menú.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/fix.png) Cambiado el nombre de algunas categorías de iconos (KMod por KMod 3D), y cambiados algunos iconos para adaptarlos mejor a las nuevas categorías.<br>
+
+***
+
+### 12-10-2015  - v2.0.0
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Cambiar interfaz de la aplicación.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Personalización Independiente de los iconos de las aplicaciones.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Actualización del módulo a versiones superiores a la 2.12.304+.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Sección de copia de seguridad añadida, registro, y más.<br>
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Muchos más cambios y personalizaciones.<br>
+
+***
+
+### 09-03-2015  - v1.0.0
+
+![](https://github.com/Krowne/Changelogs/blob/master/new.png) Versión inicial.<br>
