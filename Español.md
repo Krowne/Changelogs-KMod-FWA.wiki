@@ -13,7 +13,7 @@
 
 ***
 
-### 08-09-2017 - v2.5.8
+### 04-09-2017 - v2.5.8
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para enviar fotos a máxima calidad.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada opción de privacidad para ocultar última conexión.<br>
