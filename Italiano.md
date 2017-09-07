@@ -1,6 +1,18 @@
 # KMod FWA
 <br>
 
+### 08-09-2017 - v2.5.9
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per condividere le foto dello stato alla massima qualità.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per aumentare l'intervallo di tempo dei video nello stato, fino a 5 minuti (visibile solo nei dispositivi che avranno attiva tale opzione).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ora la statusbar assume lo stesso colore dell'intestazione (Android 5.0+).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminata opzione per colorare il pannello nelle conversazioni (fino alla risoluzione del problema).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemato problema relativo all'opzione di selezione dei contatti.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemato problema relativo all'opzione per disattivare il rapporto di consegna.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.<br>
+
+***
+
 ### 04-09-2017 - v2.5.8
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per inviare foto alla massima qualità.<br>
