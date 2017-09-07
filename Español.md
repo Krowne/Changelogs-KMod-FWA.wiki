@@ -1,11 +1,14 @@
 # KMod FWA
 <br>
 
-### 04-09-2017 - v2.5.8
+### 08-09-2017 - v2.5.9
 
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para enviar fotos a máxima calidad.<br>
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada opción de privacidad para ocultar última conexión.<br>
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arregladas todas las listas, ahora se muestran correctamente.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para mandar fotos en el estado con máxima calidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para aumentar el tiempo de los vídeos del estado, hasta 5 minutos (solo visible en dispositivos con esta opción activa).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora el statusbar se vuelve del mismo color que el header (Android 5.0+).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Borrada opción para colorear el TAB en las conversaciones (hasta poder solucionar el problema).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Solucionado problema de la opción resaltar contatos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Solucionado problema de la opción de desactivar el informe de entrega.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros errores.<br>
 
 ***
