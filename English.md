@@ -3,10 +3,10 @@
 
 ### 08-09-2017 - v2.5.9
 
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to send photos in the state with the highest quality.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to set photos in the state with the highest quality.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to increase the time of the videos of the state, up to 5 minutes (only visible in devices with this option active).<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now the statusbar becomes the same color as the header (Android 5.0+).<br>
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Deleted option to color the TAB in the conversations (until you can solve the problem).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Deleted option to color the TAB in the conversations (until problem can be solved).<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed problem of the highlight contacts option.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed problem of the option to deactivate the delivery report.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.<br>
