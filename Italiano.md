@@ -1,6 +1,16 @@
 # KMod FWA
 <br>
 
+### 21-09-2017 - v2.6.0
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunto nuovo colore di selezione.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per copiare messaggi senza date e nomi.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per rimuovere il limite dei partecipanti da un gruppo.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemato il problema per cui si compariva sempre online quando veniva disabilitato l'ultimo accesso.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.<br>
+
+***
+
 ### 08-09-2017 - v2.5.9
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per condividere le foto dello stato alla massima qualità.<br>
