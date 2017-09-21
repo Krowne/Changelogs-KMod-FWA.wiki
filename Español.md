@@ -1,6 +1,16 @@
 # KMod FWA
 <br>
 
+### 21-09-2017 - v2.6.0
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadido nuevo selector de color.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para copiar mensajes sin fecha y nombres.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se agregó la opción para eliminar el límite de los participantes para los grupos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Solucionado el problema que siempre se mantiene en línea, cuando se habilita ocultar la última conexión.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregidos otros errores.<br>
+
+***
+
 ### 08-09-2017 - v2.5.9
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para mandar fotos en el estado con máxima calidad.<br>
