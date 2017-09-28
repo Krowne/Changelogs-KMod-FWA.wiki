@@ -1,6 +1,14 @@
 # KMod FWA
 <br>
 
+### 28-09-2017 - v2.6.1
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemata l'opzione per rimuovere il limite dei partecipanti nei gruppi.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemata opzione per copiare i messaggi senza date e senza nomi.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.<br>
+
+***
+
 ### 21-09-2017 - v2.6.0
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunto nuovo colore di selezione.<br>
