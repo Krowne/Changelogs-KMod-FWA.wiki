@@ -1,6 +1,14 @@
 # KMod FWA
 <br>
 
+### 04-10-2017 - v2.6.2
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per eliminare i messaggi, entro cinque minuti dal loro invio.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per nascondere l'icona Allegato nella schermata della conversazione.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.<br>
+
+***
+
 ### 28-09-2017 - v2.6.1
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemata l'opzione per rimuovere il limite dei partecipanti nei gruppi.<br>
