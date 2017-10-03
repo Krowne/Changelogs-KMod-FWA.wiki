@@ -1,6 +1,14 @@
 # KMod FWA
 <br>
 
+### 04-10-2017 - v2.6.2
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to delete messages, up to five minutes after being sent.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to hide the Attach icon in the conversation screen.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.<br>
+
+***
+
 ### 28-09-2017 - v2.6.1
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed option to remove participants limit to groups.<br>
