@@ -1,9 +1,17 @@
 # KMod FWA
 <br>
 
-### 04-10-2017 - v2.6.2
+### 09-10-2017 - v2.6.2
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadido soporte para Nougat.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregidos otros errores.<br>
+
+***
+
+### 04-10-2017 - v2.6.2
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se ha añadido la opción de borrar mensajes, hasta cinco minutos después de ser enviados.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para ocultar el icono Adjuntar en la pantalla de conversación.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregidos otros errores.<br>
 
 ***
