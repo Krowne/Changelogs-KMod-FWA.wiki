@@ -1,6 +1,13 @@
 # KMod FWA
 <br>
 
+### 09-10-2017 - v2.6.3
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta il supporto per Nougat.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.<br>
+
+***
+
 ### 04-10-2017 - v2.6.2
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per eliminare i messaggi, entro cinque minuti dal loro invio.<br>
