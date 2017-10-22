@@ -1,7 +1,7 @@
 # KMod FWA
 <br>
 
-### 09-10-2017 - v2.6.2
+### 09-10-2017 - v2.6.3
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadido soporte para Nougat.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregidos otros errores.<br>
