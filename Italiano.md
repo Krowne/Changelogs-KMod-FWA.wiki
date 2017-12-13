@@ -1,6 +1,13 @@
 # KMod FWA
 <br>
 
+### 13-12-2017 - v2.6.4
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta personalizzazione per il piccolo Widget.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Revisione del codice, miglioramenti, e sistemazioni di bug.<br>
+
+***
+
 ### 09-10-2017 - v2.6.3
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta il supporto per Nougat.<br>
