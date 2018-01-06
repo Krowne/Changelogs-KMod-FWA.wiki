@@ -1,6 +1,17 @@
 # KMod FWA
 <br>
 
+### 06-01-2018 - v2.6.5
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida la opción para cambiar los mensajes flotantes (Toast) con la misma apariencia que KMod FWA.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora cuando active la opción "Eliminar mensajes enviados", puede eliminar mensajes de cualquier fecha.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora cuando está activa la opción de ocultar la última conexión, no se mostrarán los Toast de error de privacidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Optimizado el código de las opciones de privacidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arregladas opciones de privacidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrección de la personalización del estado en conversaciones.<br>
+
+***
+
 ### 13-12-2017 - v2.6.4
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida personalización para el widget pequeño.<br>
