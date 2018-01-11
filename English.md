@@ -1,6 +1,13 @@
 # KMod FWA
 <br>
 
+### 11-01-2018 - v2.6.6
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now you can activate/deactivate custom Toast.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed errors of the last betas.<br>
+
+***
+
 ### 06-01-2018 - v2.6.5
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added the option to change the floating messages (Toast) with the same appearance as KMod FWA.<br>
