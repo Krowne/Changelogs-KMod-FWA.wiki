@@ -1,6 +1,20 @@
 # KMod FWA
 <br>
 
+### 01-02-2018 - v2.6.7
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Android SDK aggiornato alla versione 27.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per evitare la cancellazione di messaggi spediti dai propri contatti.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per mostrare la connessione o la disconnessione dei propri contatti (funziona solamente con i contatti con i quali è stata iniziata una conversazione durante l'ingresso in WhatsApp).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Adesso, quando un'opzione si interrompe, non interromperà le altre opzioni di KMod FWA.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Adesso, all'aggiornamento di KMod FWA, gli agganci verranno aggiornati automaticamente all'ingresso in WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiornato alle ultime Beta.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta lingua indonesiano.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Correzione dell'opzione per cancellare i messaggi di qualsiasi data.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri problemi.<br>
+
+***
+
 ### 11-01-2018 - v2.6.6
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ora è possibile attivare/disattivare i custom Toast.<br>
