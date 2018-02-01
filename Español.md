@@ -5,7 +5,7 @@
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Actualización de Android SDK a la versión 27.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para evitar la eliminación de mensajes enviados por nuestros contactos.<br>
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para mostrar la conexión o desconexión de nuestros contactos (Solo funciona con los contactos en los que hemos entrado en su conversación al entrar en WhatsAppa).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para mostrar la conexión o desconexión de nuestros contactos (Solo funciona con los contactos en los que hemos entrado en su conversación al entrar en WhatsApp).<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora cuando se rompa una opción, no romperá al resto de opciónes de KMod FWA.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora cuando actualices KMod FWA, los Hooks se actualizarán automaticamente al entrar en WhatsApp.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Actualización a las últimas Betas.<br>
