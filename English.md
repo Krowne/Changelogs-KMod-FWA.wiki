@@ -1,6 +1,20 @@
 # KMod FWA
 <br>
 
+### 01-02-2018 - v2.6.7
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Android SDK update to version 27.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to avoid the deletion of messages sent by your contacts.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to show the connection or disconnection of your contacts (It only works with the contacts in which you have entered a conversation when entering WhatsApp).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now when an option is broken, it will not break the other KMod FWA options.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now when you update KMod FWA, the Hooks will be updated automatically when you enter WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Update to the latest Betas.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added Indonesian language.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Correction of the option to delete messages of any date.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other problems.<br>
+
+***
+
 ### 11-01-2018 - v2.6.6
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now you can activate/deactivate custom Toast.<br>
