@@ -3,17 +3,17 @@
 
 ### 13-03-2018 - v2.6.8
 
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para activar la función oculta de los Stickers.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para activar la función oculta de administración de grupos.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para activar la función oculta para bloquear la grabación de mensajes de voz.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida personalización a las nuevas secciones.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para mostrar los recibos de lectura mientras chateas.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Desactivada la opción de copiar mensajes de conversaciones fin fecha y nombre (hasta solucionar el problema).
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregida la opción para ocultar el recibo de lectura de los mensajes (ahora también funciona con los estados).
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrigido el problema que impedía abrir WhatsApp con las últimas versiones Beta.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrigida la personalización de la fecha central en las últimas betas.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrigida la personalización de las listas.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregidos otros problemas.
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para activar la función oculta de los Stickers.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para activar la función oculta de administración de grupos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para activar la función oculta para bloquear la grabación de mensajes de voz.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida personalización a las nuevas secciones.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida opción para mostrar los recibos de lectura mientras chateas.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Desactivada la opción de copiar mensajes de conversaciones fin fecha y nombre (hasta solucionar el problema).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregida la opción para ocultar el recibo de lectura de los mensajes (ahora también funciona con los estados).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrigido el problema que impedía abrir WhatsApp con las últimas versiones Beta.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrigida la personalización de la fecha central en las últimas betas.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrigida la personalización de las listas.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregidos otros problemas.<br>
 
 ***
 
