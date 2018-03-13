@@ -1,6 +1,22 @@
 # KMod FWA
 <br>
 
+### 13-03-2018 - v2.6.8
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per attivare funzioni nascoste degli Stickers.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per attivare funzioni nascoste di gestione gruppi.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per attivare funzione nascosta Added per il blocco delle registrazioni vocali.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta Personalizzazione alle nuove sezioni.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per visualizzare la lettura dei ricevuti durante la chat.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Disattivata opzione per copiare data e nome Disabled option to dai messaggi di una conversazione (fino a risoluzione del problema).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretta opzione per nascondere la lettura dei messaggi ricevuti (ora funzionante anche negli stati).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto problema che preveniva l'apertura di WhatsApp con le ultime versioni  Beta.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) La personalizzazione della data centrale nelle ultime beta è stata corretta.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) La personalizzazione delle liste è stata corretta.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risoluzione di altri problemi.<br>
+
+***
+
 ### 01-02-2018 - v2.6.7
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Android SDK aggiornato alla versione 27.<br>
