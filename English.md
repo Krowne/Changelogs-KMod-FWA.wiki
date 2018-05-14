@@ -1,6 +1,12 @@
 # KMod FWA
 <br>
 
+### 14-05-2018 - v2.6.9
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Updated expiration date.<br>
+
+***
+
 ### 13-03-2018 - v2.6.8
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to activate hidden function of Stickers.<br>
