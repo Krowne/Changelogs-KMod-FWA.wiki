@@ -1,6 +1,18 @@
 # KMod FWA
 <br>
 
+### 12-07-2018 - v2.7.0
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta whitelist e blacklist per le opzioni, opzione per nascondere le conferme di lettura.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per nascondere la visualizzazione degli stati, con la whitelist e la blacklist.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunte icone per la sezione Sezione delle schermate delle conversazioni.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta lingua Rumena.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Nuova ristrutturazione del formato della schermata della sezione delle conversazioni.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminate le opzioni per eliminare i messaggi spediti, finchè il problema verrà risolto in modo che possa funzionare nuovamente.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti problemi di interfaccia.<br>
+
+***
+
 ### 14-05-2018 - v2.6.9
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Data di scadenza aggiornata.<br>
