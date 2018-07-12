@@ -1,6 +1,18 @@
 # KMod FWA
 <br>
 
+### 12-07-2018 - v2.7.0
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added whitelist and blacklist for the option, hide reading confirmation.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to hide you've seen status, with whitelist and blacklist.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added icons for the section of the conversation screen.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added Romanian language.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restructuring of the Screen format of the conversations section.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Deleted the Delete sent messages option, until the problem is solved.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Solved interface problems.<br>
+
+***
+
 ### 14-05-2018 - v2.6.9
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Updated expiration date.<br>
