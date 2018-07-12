@@ -3,13 +3,13 @@
 
 ### 12-07-2018 - v2.7.0
 
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se agrego lista blanca y lista negra para la opción, ocultar confirmación de lectura.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se agregó la opción para ocultar cuando vea el estado, con lista blanca y lista negra.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidos iconos para la sección Secciones de la pantalla de conversación.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadido idioma Rumano.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restructuración de la sección Formato de pantalla de la sección conversaciones.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Se eliminó la opción Eliminar mensajes enviados, hasta que se resuelva el problema.
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados problemas de interfaz.
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se agrego lista blanca y lista negra para la opción, ocultar confirmación de lectura.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se agregó la opción para ocultar cuando vea el estado, con lista blanca y lista negra.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidos iconos para la sección Secciones de la pantalla de conversación.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadido idioma Rumano.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restructuración de la sección Formato de pantalla de la sección conversaciones.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Se eliminó la opción Eliminar mensajes enviados, hasta que se resuelva el problema.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados problemas de interfaz.<br>
 
 ***
 
