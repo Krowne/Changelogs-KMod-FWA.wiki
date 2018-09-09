@@ -1,6 +1,18 @@
 # KMod FWA
 <br>
 
+### 09-09-2018 - v2.7.1
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per personalizzare l'interfaccia del font<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per disabilitare tutti i tab (ad eccezione di quello delle chat).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ora non verrà più mostrato un avvertimento quando un messaggio è stato cancellato.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolta opzione per evitare l'eliminazione dei messaggi (non funzionavano correttamente su alcuni dispositivi).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il problema della privacy per nascondere la registrazione audio e la scrittura.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati pulsanti tab, ora mostrano correttamente il pulsante relativo alla selezione.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemati altri errori.
+
+***
+
 ### 12-07-2018 - v2.7.0
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta whitelist e blacklist per le opzioni, opzione per nascondere le conferme di lettura.<br>
