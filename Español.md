@@ -3,6 +3,7 @@
 
 ### 09-09-2018 - v2.7.1
 
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida la opción para personalizar la fuente de la interfaz.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida la opción para deshabilitar todas las pestañas (excepto la de los chats).<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora no se mostrará una advertencia cuando se haya eliminado un mensaje.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada la opción para evitar la eliminación de mensajes (no funcionaba correctamente en algunos dispositivos).<br>
