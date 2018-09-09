@@ -1,6 +1,17 @@
 # KMod FWA
 <br>
 
+### 09-09-2018 - v2.7.1
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to disable all tabs (except for chats).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now a warning will not be shown when a message has been deleted.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed option to avoid deleting messages (I was not working correctly on some devices).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed privacy option, hide recording audio and writing.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed tab button, now correctly shows the button according to the section.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.<br>
+
+***
+
 ### 12-07-2018 - v2.7.0
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added whitelist and blacklist for the option, hide reading confirmation.<br>
