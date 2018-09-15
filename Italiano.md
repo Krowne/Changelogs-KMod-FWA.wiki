@@ -1,6 +1,18 @@
 # KMod FWA
 <br>
 
+### 16-09-2018 - v2.7.2
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta sezione per colorare lo sfondo delle celle di stato, nella lista degli stati.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ottimizzazione del codice, in modo che carichi gli aggiornamenti più velocemente.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) L'opzione sempre online è stata eliminata, per il momento non è possibile farla funzionare.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolta l'opzione per evitare la cancellazione dei messaggi.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) L'opzione privacy, nascondi la registrazione e la scrittura dell'audio, è stata corretta. <br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il problema con le icone della lista delle chiamate.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Correzione di altri errori.<br>
+
+***
+
 ### 09-09-2018 - v2.7.1
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta opzione per personalizzare l'interfaccia del font<br>
