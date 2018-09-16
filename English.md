@@ -1,6 +1,15 @@
 # KMod FWA
 <br>
 
+### 17-09-2018 - v2.7.3
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added swipe option to reply messages (from WhatsApp 2.18.282).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now with the option not to show updates when there is an update, the update toast will be displayed only twice, and not every time you enter WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed bug with background colors which show black color by default.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Other bugs fixed.<br>
+
+***
+
 ### 16-09-2018 - v2.7.2
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added section to color background the cells of status, in the list of status.<br>
