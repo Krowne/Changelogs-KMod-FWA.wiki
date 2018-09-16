@@ -1,6 +1,15 @@
 # KMod FWA
 <br>
 
+### 17-09-2018 - v2.7.3
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta l'opzione per rispondere ai messaggi con uno swipe (da WhatsApp 2.18.282).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ora con l'opzione di non mostrare gli aggiornamenti, quando c'è un aggiornamento, il messaggio di aggiornamento verrà visualizzato solo due volte, e non ogni volta che si entra in WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretto il bug con il colore degli sfondi che mostrava di default il colore nero.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Correzione di altri errori.<br>
+
+***
+
 ### 16-09-2018 - v2.7.2
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta sezione per colorare lo sfondo delle celle di stato, nella lista degli stati.<br>
