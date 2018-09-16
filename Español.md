@@ -1,6 +1,15 @@
 # KMod FWA
 <br>
 
+### 17-09-2018 - v2.7.3
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se agregó la opción deslizar para responder mensajes (de WhatsApp 2.18.282).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora con la opción de no mostrar actualizaciones, cuando hay una actualización, el Toast de actualización se mostrará solo dos veces, y no cada vez que ingrese a WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigió el error con el color de los fondos que mostraba por defecto el color negro.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Otros errores fueron corregidos.<br>
+
+***
+
 ### 16-09-2018 - v2.7.2
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida una sección para colorear el fondo de las celdas del estado, en la lista de estado.<br>
