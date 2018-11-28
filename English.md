@@ -10,6 +10,8 @@
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed privacy options.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Other bugs fixed.<br>
 
+***
+
 ### 17-09-2018 - v2.7.3
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added swipe option to reply messages (from WhatsApp 2.18.282).<br>
