@@ -1,6 +1,16 @@
 # KMod FWA
 <br>
 
+### 28-11-2018 - v2.7.4
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) - Aggiunta lingua polacco.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti problemi di interfaccia.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolta l'opzione per evitare la cancellazione dei messaggi.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Sistemate opzioni di privacy.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Correzione di altri errori.<br>
+
+***
+
 ### 17-09-2018 - v2.7.3
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta l'opzione per rispondere ai messaggi con uno swipe (da WhatsApp 2.18.282).<br>
