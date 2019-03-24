@@ -1,6 +1,12 @@
 # KMod FWA
 <br>
 
+### 24-03-2019 - v2.7.5
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Extended KMod FWA expiration date.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Disabled all features that use Hooks until solving the problem of compatibility with new versions.
+
+***
 
 ### 28-11-2018 - v2.7.4
 
