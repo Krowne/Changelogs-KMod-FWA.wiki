@@ -1,6 +1,13 @@
 # KMod FWA
 <br>
 
+### 24-03-2018 - v2.7.5
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fecha de vencimiento de KMod FWA extendida.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Desactivadas todas las funciones que usan Hooks hasta resolver el problema de compatibilidad con las nuevas versiones.
+
+***
+
 ### 28-11-2018 - v2.7.4
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadido idioma Polaco.<br>
