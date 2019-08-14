@@ -1,6 +1,22 @@
 # KMod FWA
 <br>
 
+### 14-08-2019 - v2.7.6
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added all privacy options again.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Now you can add a button on the conversations screen to make phone calls.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restructured the icons section within the Conversations section.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) New method to update libraries (Hooks). They are now updated by selecting the Update libraries option, in the Updates section.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed the Clear cache option in Settings (Now use the Update libraries option).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed the automatic update of Hooks when entering WhatsApp (It didn't work correctly on some devices).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed swipe to respond option (it's already active by default).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed option to activate Stickers (it's already active by default).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed option to replace the call button of WhatsApp by telephone calls (a separate button was added).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed personalization of some screens of the Settings section (for now).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.
+
+***
+
 ### 24-03-2019 - v2.7.5
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Extended KMod FWA expiration date.<br>
