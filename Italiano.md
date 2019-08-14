@@ -1,6 +1,22 @@
 # KMod FWA
 <br>
 
+### 14-08-2018 - v2.7.6
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunte di nuovo tutte le opzioni sulla privacy.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ora puoi aggiungere un pulsante nella schermata delle conversazioni per effettuare chiamate.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ristrutturata la sezione icone all'interno della sezione Conversazioni.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Nuovo metodo per aggiornare le librerie (hook). Ora vengono aggiornati selezionando l'opzione Aggiorna librerie, nella sezione Aggiornamenti.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Rimossa l'opzione Cancella cache in Impostazioni (ora usa l'opzione Aggiorna librerie).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Rimosso l'aggiornamento automatico di Hooks durante l'accesso a WhatsApp (non funzionava correttamente su alcuni dispositivi).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Rimossa l'opzione scorri per rispondere (è già attiva per impostazione predefinita).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Opzione rimossa per attivare gli adesivi (è già attivo per impostazione predefinita).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Rimossa l'opzione per sostituire il pulsante di chiamata di WhatsApp con le telefonate (è stato aggiunto un pulsante separato).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Rimossa la personalizzazione di alcune schermate della sezione Impostazioni (per ora).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti altri errori.
+
+***
+
 ### 24-03-2018 - v2.7.5
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Data di scadenza del KMod FWA estesa.<br>
