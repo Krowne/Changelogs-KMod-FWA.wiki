@@ -1,6 +1,21 @@
 # KMod FWA
 <br>
 
+### 14-08-2018 - v2.7.6
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora puedes añadir un botón en la pantalla de conversaciones para realizar llamadas de teléfono.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restructurada la sección de iconos dentro de la sección Conversaciones.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Nuevo metodo para actualizar las bibliotecas (Hooks). Ahora se actualizan seleccionando la opción Actualizar bibliotecas, dentro de la sección Actualizaciones.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminada la sección Borrar cache dentro de Ajustes (Ahora se utiliza la opción Actualizar bibliotecas). <br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminada la actualización automatica de bibliotecas al entrar en WhatsApp (No funcionaba correctamente en algunos dispositivos).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminada opción deslizar para responder (ya viene activa por defecto).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminada opción activar Stickers (ya viene activa por defecto).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminada opción para sustituir el botón de llamadas de WhatsApp por llamadas de teléfono (Se añadió un botón independiente).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Eliminada personalización de algunas pantallas de la sección Ajustes (por ahora).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros errores.<br>
+
+***
+
 ### 24-03-2018 - v2.7.5
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fecha de vencimiento de KMod FWA extendida.<br>
