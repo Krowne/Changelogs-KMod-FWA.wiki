@@ -3,6 +3,7 @@
 
 ### 14-08-2018 - v2.7.6
 
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidas de nuevo todas las opciones de privacidad.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora puedes añadir un botón en la pantalla de conversaciones para realizar llamadas de teléfono.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restructurada la sección de iconos dentro de la sección Conversaciones.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Nuevo metodo para actualizar las bibliotecas (Hooks). Ahora se actualizan seleccionando la opción Actualizar bibliotecas, dentro de la sección Actualizaciones.<br>
