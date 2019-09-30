@@ -1,7 +1,18 @@
 # KMod FWA
 <br>
 
-### 14-08-2018 - v2.7.6
+### 30-09-2019 - v2.7.7
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se añadió la opción para activar el modo permisivo de Linux SE en la configuración (los cambios se aplican al reiniciar mostrando un Toast o ingresando KMod FWA).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigió la personalización de burbujas.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigió la personalización de burbujas de notas de voz.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigió la privacidad de ocultar la grabación de audio o escritura.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigió la personalización de algunos iconos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigieron otros errores.
+
+***
+
+### 14-08-2019 - v2.7.6
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidas de nuevo todas las opciones de privacidad.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ahora puedes añadir un botón en la pantalla de conversaciones para realizar llamadas de teléfono.<br>
@@ -17,7 +28,7 @@
 
 ***
 
-### 24-03-2018 - v2.7.5
+### 24-03-2019 - v2.7.5
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fecha de vencimiento de KMod FWA extendida.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Desactivadas todas las funciones que usan Hooks hasta resolver el problema de compatibilidad con las nuevas versiones.
