@@ -1,6 +1,17 @@
 # KMod FWA
 <br>
 
+### 30-09-2019 - v2.7.7
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to activate the permissive Linux SE mode in settings (Changes are applied when restarting showing a Toast, or entering KMod FWA).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed bubble customization.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed voice note bubble customization.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed privacy of hiding recording audio or writing.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed customization of some icons.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.
+
+***
+
 ### 14-08-2019 - v2.7.6
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added all privacy options again.<br>
