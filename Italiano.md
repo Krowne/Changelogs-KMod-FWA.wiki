@@ -1,6 +1,17 @@
 # KMod FWA
 
-### 14-08-2018 - v2.7.6
+### 30-09-2019 - v2.7.7
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta l'opzione per attivare la modalità Linux SE permissiva nelle impostazioni (le modifiche vengono applicate quando si riavvia mostrando un Toast o si accede a KMod FWA).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il problema della personalizzazione delle bolle.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il problema con la personalizzazione della bolla del memo vocale.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il problema della privacy per nascondere la registrazione dell'audio o della scrittura.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretta la personalizzazione di alcune icone.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti altri errori.
+
+***
+
+### 14-08-2019 - v2.7.6
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunte di nuovo tutte le opzioni sulla privacy.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Ora puoi aggiungere un pulsante nella schermata delle conversazioni per effettuare chiamate.<br>
@@ -16,7 +27,7 @@
 
 ***
 
-### 24-03-2018 - v2.7.5
+### 24-03-2019 - v2.7.5
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Data di scadenza del KMod FWA estesa.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Disabilita tutte le funzionalità che utilizzano Hooks fino a risolvere il problema della compatibilità con le nuove versioni.
