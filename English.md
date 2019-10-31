@@ -1,6 +1,27 @@
 # KMod FWA
 <br>
 
+### 31-10-2019 - v2.7.8
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to color the text of the menu tabs.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Added again the menu to customize the main interface icons (it was disabled).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed bubble customization.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed the option to add the color to the application title.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corrected and restructured the code to assign colors to some sections of WhatsApp (like the status bar).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed access to the "About .." section.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed Toast of custom behavior.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed the Toast that hides the error in privacy.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed privacy option to hide contacts.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed a bug that prevented writing in groups.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed a bug that prevented displaying custom icons in the main menu.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed the problem of lag.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed the option to hide contacts and groups (if it doesn't work, delete and add contacts or groups again).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed some bugs on the conversation screen.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed option to hide tabs in versions higher than WhatsApp 2.19.289<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Restructured the show/hide calls in conversation section, this created confusion with the new options.
+
+***
+
 ### 30-09-2019 - v2.7.7
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to activate the permissive Linux SE mode in settings (Changes are applied when restarting showing a Toast, or entering KMod FWA).<br>
