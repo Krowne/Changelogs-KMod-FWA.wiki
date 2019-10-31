@@ -1,5 +1,26 @@
 # KMod FWA
 
+### 31-10-2019 - v2.7.8
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta l'opzione per colorare il testo delle schede dei menu.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Aggiunto di nuovo il menu per personalizzare le icone dell'interfaccia principale (era disabilitato).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il problema della personalizzazione delle bolle.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretta l'opzione per aggiungere il colore al titolo dell'applicazione.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretto e ristrutturato il codice per assegnare i colori ad alcune sezioni di WhatsApp (come la barra di stato).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto l'accesso alla sezione "Informazioni su".<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto Toast di comportamento personalizzato.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il Toast che nasconde l'errore nella privacy.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretta l'opzione di privacy per nascondere i contatti.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto un bug che impediva la scrittura in gruppi.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto un bug che impediva la visualizzazione di icone personalizzate nel menu principale.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolto il problema del ritardo.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretta l'opzione per nascondere contatti e gruppi (se non funziona, eliminare e aggiungere nuovamente contatti o gruppi).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti alcuni bug nella schermata di conversazione.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corretta l'opzione per nascondere le schede nelle versioni successive a WhatsApp 2.19.289<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Ristrutturato lo show / nascondi chiamate nella sezione conversazione, questo ha creato confusione con le nuove opzioni.
+
+***
+
 ### 30-09-2019 - v2.7.7
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta l'opzione per attivare la modalità Linux SE permissiva nelle impostazioni (le modifiche vengono applicate quando si riavvia mostrando un Toast o si accede a KMod FWA).<br>
