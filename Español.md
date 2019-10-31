@@ -1,7 +1,7 @@
 # KMod FWA
 <br>
 
-### 31-10-2019 - v2.7.7
+### 31-10-2019 - v2.7.8
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se añadió la opción para colorear el texto de las pestañas del menú.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se añadieron nuevamente los menús para personalizar los íconos de la interfaz principal (ello estaba desactivado).<br>
