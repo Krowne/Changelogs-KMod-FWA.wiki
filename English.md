@@ -1,6 +1,18 @@
 # KMod FWA
 <br>
 
+### 17-03-2020 - v2.7.9
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added again the option to copy messages without date or without the name of the contact.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added an option in the Settings menu, to disabled the module without restarting the device.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Removed support for tinting the statusbar in versions lower Android 5.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Disable tabs has been disabled until the code is corrected.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) From now on the lists to hide read confirmations from chats and states are not available, and the option to hide read will be the same for chats and states.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed some color bugs on the conversation screen.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other errors.<br>
+
+***
+
 ### 31-10-2019 - v2.7.8
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added option to color the text of the menu tabs.<br>
