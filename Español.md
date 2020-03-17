@@ -1,6 +1,18 @@
 # KMod FWA
 <br>
 
+### 17-03-2020 - v2.7.9
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se añadió nuevamente la opción de copiar mensajes sin fecha o sin el nombre del contacto.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se añadió una opción en el menú Configuración, para deshabilitar el módulo sin reiniciar el dispositivo.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Se eliminó el soporte para tintar la barra de estado en versiones inferiores a Android 5.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Desactivar pestañas se ha desactivado hasta que se corrija el código.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) De ahora en adelante, las listas para ocultar las confirmaciones de lectura de los chats y los estados no están disponibles, y la opción para ocultar la lectura será la misma para los chats y los estados.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigieron algunos errores de color en la pantalla de conversación.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se corrigieron otros errores.
+
+***
+
 ### 31-10-2019 - v2.7.8
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se añadió la opción para colorear el texto de las pestañas del menú.<br>
