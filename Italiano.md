@@ -1,5 +1,17 @@
 # KMod FWA
 
+### 17-03-2020 - v2.7.9
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta di nuovo l'opzione per copiare i messaggi senza data o senza il nome del contatto.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta un'opzione nel menu Impostazioni, per disabilitare il modulo senza riavviare il dispositivo.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Rimosso il supporto per la colorazione della barra di stato nelle versioni precedenti ad Android 5.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/del.png) Disabilitare le schede è stato disabilitato fino alla correzione del codice.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) D'ora in poi gli elenchi per nascondere le conferme di lettura dalle chat e dagli stati non sono disponibili e l'opzione per nascondere la lettura sarà la stessa per le chat e gli stati.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti alcuni bug di colore nella schermata di conversazione.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti altri errori.
+
+***
+
 ### 31-10-2019 - v2.7.8
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta l'opzione per colorare il testo delle schede dei menu.<br>
