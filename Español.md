@@ -1,6 +1,17 @@
 # KMod FWA
 <br>
 
+### 12-05-2020 - v2.8.0
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadidos stickers animados.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Restructurada la sección de iconos de interfaz.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada la configuración de iconos de interfaz y conversaciones (Para una correcta visualización, se ve solo cuando el modo nocturno de Android está activo).<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Se adaptaron de nuevo los ticks personalizados, pero de momento el color de los ticks recibido y leido en conversación no es configurable.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregido un error en el que las notas de audio con avatar activado, forzaban cierre de WhatsApp.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Corregidos otros errores.<br>
+
+***
+
 ### 17-03-2020 - v2.7.9
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Se añadió nuevamente la opción de copiar mensajes sin fecha o sin el nombre del contacto.<br>
