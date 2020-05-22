@@ -1,5 +1,14 @@
 # KMod FWA
 
+### 22-05-2020 - v2.8.1
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta di nuovo l'opzione per nascondere le schede in modo indipendente.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Opzione fissa per nascondere tutte le schede.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolta l'opzione che disabilitava KMod FWA dalle sue impostazioni impediva il rientro nell'applicazione<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti altri bug.<br>
+
+***
+
 ### 12-05-2020 - v2.8.0
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunti adesivi animati.<br>
