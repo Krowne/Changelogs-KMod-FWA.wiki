@@ -1,6 +1,15 @@
 # KMod FWA
 <br>
 
+### 22-05-2020 - v2.8.1
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added again the option to hide the tabs independently.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed option to hide all tabs.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed the option that disabling KMod FWA from its settings prevented getting back into the application.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other bugs.<br>
+
+***
+
 ### 12-05-2020 - v2.8.0
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added animated stickers.<br>
