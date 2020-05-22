@@ -6,7 +6,7 @@
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida de nueva la opción para ocultar las pestañas de forma independiente.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada la opción de ocultar todas las pestañas.<br>
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglada la opción que al desactivar KMod FWA desde sus ajustes impedía volver a meterse dentro de la aplicación.<br>
-![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other bugs.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros errores.<br>
 
 ***
 
