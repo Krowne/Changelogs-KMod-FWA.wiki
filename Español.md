@@ -1,6 +1,13 @@
 # KMod FWA
 <br>
 
+### 02-01-2021 - v2.8.2
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Actualizada fecha de caducidad.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros errores.<br>
+
+***
+
 ### 22-05-2020 - v2.8.1
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Añadida de nueva la opción para ocultar las pestañas de forma independiente.<br>
