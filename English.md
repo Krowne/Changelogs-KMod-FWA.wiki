@@ -1,6 +1,13 @@
 # KMod FWA
 <br>
 
+### 22-05-2020 - v2.8.2
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Update expiration date.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Fixed other bugs.<br>
+
+***
+
 ### 22-05-2020 - v2.8.1
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Added again the option to hide the tabs independently.<br>
