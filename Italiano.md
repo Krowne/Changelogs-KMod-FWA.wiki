@@ -1,5 +1,12 @@
 # KMod FWA
 
+### 02-01-2021 - v2.8.2
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiorna la data di scadenza.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Risolti altri bug.<br>
+
+***
+
 ### 22-05-2020 - v2.8.1
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Aggiunta di nuovo l'opzione per nascondere le schede in modo indipendente.<br>
