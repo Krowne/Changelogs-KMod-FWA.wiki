@@ -1,5 +1,13 @@
 # KMod FWA
 
+### 09-02-2021 - v2.8.3
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Base requerida 2.21.4.1.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglado un error que impedía abrir WhatsApp 2.21.4.1.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Arreglados otros errores.<br>
+
+***
+
 ### 02-01-2021 - v2.8.2
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Actualizada fecha de caducidad.<br>
