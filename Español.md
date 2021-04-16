@@ -1,5 +1,13 @@
 # KMod FWA
 
+### 16-04-2021 - v2.8.4
+
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Actualizado Gradle  y algunos métodos obsoletos.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Comprobación de compatibilidad de las últimas versiones de Magisk, módulos Riru core y Yahfa.<br>
+![](https://raw.githubusercontent.com/Krowne/Changelogs/master/fix.png) Algunas correcciones de errores.<br>
+
+***
+
 ### 09-02-2021 - v2.8.3
 
 ![](https://raw.githubusercontent.com/Krowne/Changelogs/master/new.png) Base requerida 2.21.4.1.<br>
